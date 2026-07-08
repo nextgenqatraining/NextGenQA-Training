@@ -12,3 +12,52 @@ pre{color:#e2e8f0}
 .timeline div{border-left:4px solid #2563eb;padding:10px 18px;margin:12px 0;background:#f8fafc}
 footer{background:#0f172a;color:#fff;padding:40px 0}
 @media(max-width:768px){.hero h1{font-size:2.5rem}}
+/* ===========================
+   Brand Logo
+=========================== */
+
+.brand-logo{
+    height:56px;
+    width:auto;
+    transition:.3s ease;
+}
+
+.brand-logo:hover{
+    transform:scale(1.05);
+}
+
+/* ===========================
+   Brand Text
+=========================== */
+
+.brand-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.1;
+}
+
+.brand-title{
+    font-size:1.65rem;
+    font-weight:800;
+    letter-spacing:.6px;
+    color:#ffffff;
+    font-family:'Inter',sans-serif;
+}
+
+.brand-tagline{
+    font-size:.78rem;
+    font-weight:600;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:#fbbf24;
+    margin-top:3px;
+}
+
+.navbar-brand:hover .brand-title{
+    color:#60a5fa;
+    transition:.3s ease;
+}
+
+.navbar-brand{
+    text-decoration:none;
+}
