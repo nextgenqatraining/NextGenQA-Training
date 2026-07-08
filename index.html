@@ -124,13 +124,109 @@ reports/
 <div class="container text-center">
 <h2>Ready to Start?</h2>
 <p>Book a free demo and discuss your learning goals.</p>
-<form class="row g-3 justify-content-center">
-<div class="col-md-5"><input class="form-control" placeholder="Name"></div>
-<div class="col-md-5"><input class="form-control" placeholder="Email"></div>
-<div class="col-md-5"><input class="form-control" placeholder="Phone"></div>
-<div class="col-md-5"><select class="form-select"><option>Course</option><option>Manual Testing</option><option>Playwright + TypeScript</option></select></div>
-<div class="col-10"><textarea rows="4" class="form-control" placeholder="Message"></textarea></div>
-<div class="col-12"><button class="btn btn-primary btn-lg">Book Free Demo</button></div>
+<form action="https://api.web3forms.com/submit" method="POST">
+
+    <!-- Replace with your Web3Forms Access Key -->
+    <input type="hidden" name="access_key" value="38fa5830-34ea-40ec-8fae-5b0b34a5b994">
+
+    <!-- Email Subject -->
+    <input type="hidden" name="subject" value="NextGen QA - New Course Request">
+
+    <!-- Disable Captcha -->
+    <input type="hidden" name="botcheck" value="">
+
+    <div class="row g-3 justify-content-center">
+
+        <div class="col-md-6">
+            <input type="text"
+                   class="form-control"
+                   name="Full Name"
+                   placeholder="Full Name *"
+                   required>
+        </div>
+
+        <div class="col-md-6">
+            <input type="email"
+                   class="form-control"
+                   name="Email"
+                   placeholder="Email Address *"
+                   required>
+        </div>
+
+        <div class="col-md-6">
+            <input type="tel"
+                   class="form-control"
+                   name="Phone"
+                   placeholder="Mobile Number *"
+                   required>
+        </div>
+
+        <div class="col-md-6">
+            <select class="form-select"
+                    name="Interested Course"
+                    required>
+                <option value="">Select Course *</option>
+                <option>Manual Testing</option>
+                <option>Playwright + TypeScript</option>
+            </select>
+        </div>
+
+        <div class="col-md-6">
+            <select class="form-select"
+                    name="Experience">
+                <option value="">Current Experience</option>
+                <option>Fresher</option>
+                <option>0 - 2 Years</option>
+                <option>2 - 5 Years</option>
+                <option>5 - 10 Years</option>
+                <option>10+ Years</option>
+            </select>
+        </div>
+
+        <div class="col-md-6">
+            <input type="text"
+                   class="form-control"
+                   name="Current Company"
+                   placeholder="Current Company (Optional)">
+        </div>
+
+        <div class="col-md-6">
+            <select class="form-select"
+                    name="Preferred Batch">
+                <option value="">Preferred Batch</option>
+                <option>Weekdays</option>
+                <option>Weekends</option>
+            </select>
+        </div>
+
+        <div class="col-md-6">
+            <select class="form-select"
+                    name="How did you hear about us?">
+                <option value="">How did you hear about us?</option>
+                <option>Google Search</option>
+                <option>LinkedIn</option>
+                <option>YouTube</option>
+                <option>Friend / Referral</option>
+                <option>WhatsApp</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="col-12">
+            <textarea class="form-control"
+                      rows="5"
+                      name="Message"
+                      placeholder="Tell us about your learning goals..."></textarea>
+        </div>
+
+        <div class="col-12 text-center mt-4">
+            <button type="submit" class="btn btn-primary btn-lg px-5">
+                Book Free Demo
+            </button>
+        </div>
+
+    </div>
+
 </form>
 </div></section>
 
