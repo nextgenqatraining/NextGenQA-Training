@@ -1,0 +1,92 @@
+@import url("variables.css");
+
+/* Reset */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:var(--font-family);
+    font-size:var(--fs-md);
+    font-weight:var(--fw-regular);
+    color:var(--color-text);
+    background:var(--color-bg);
+    line-height:1.7;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+    transition:var(--transition);
+}
+
+button,
+input,
+textarea,
+select{
+    font:inherit;
+}
+
+button{
+    cursor:pointer;
+    border:none;
+}
+
+ul{
+    list-style:none;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color:var(--color-dark);
+    font-weight:var(--fw-extrabold);
+    line-height:1.2;
+}
+
+h1{font-size:var(--fs-4xl);}
+h2{font-size:var(--fs-3xl);}
+h3{font-size:var(--fs-2xl);}
+h4{font-size:var(--fs-xl);}
+
+p{
+    color:var(--color-text-light);
+    margin-bottom:1rem;
+}
+
+section{
+    padding:6rem 0;
+}
+
+.container-custom{
+    width:min(92%,var(--container));
+    margin:auto;
+}
+
+.text-gradient{
+    background:linear-gradient(90deg,var(--color-primary),var(--color-secondary));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.shadow{
+    box-shadow:var(--shadow-md);
+}
+
+.rounded{
+    border-radius:var(--radius-lg);
+}

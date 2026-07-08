@@ -1,0 +1,95 @@
+@import url("variables.css");
+
+/* Learning Roadmap */
+
+.roadmap{
+    position:relative;
+    max-width:900px;
+    margin:0 auto;
+}
+
+.roadmap::before{
+    content:"";
+    position:absolute;
+    left:28px;
+    top:0;
+    bottom:0;
+    width:4px;
+    background:linear-gradient(var(--color-primary),var(--color-secondary));
+    border-radius:999px;
+}
+
+.roadmap-item{
+    position:relative;
+    padding-left:80px;
+    margin-bottom:2rem;
+}
+
+.roadmap-dot{
+    position:absolute;
+    left:14px;
+    top:18px;
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--color-primary),var(--color-secondary));
+    border:4px solid #fff;
+    box-shadow:var(--shadow-sm);
+}
+
+.roadmap-card{
+    background:#fff;
+    border-radius:20px;
+    padding:1.75rem;
+    box-shadow:var(--shadow-sm);
+    border:1px solid rgba(15,23,42,.06);
+    transition:var(--transition);
+}
+
+.roadmap-card:hover{
+    transform:translateY(-6px);
+    box-shadow:var(--shadow-lg);
+}
+
+.roadmap-week{
+    display:inline-block;
+    padding:.35rem .85rem;
+    border-radius:999px;
+    background:#eef4ff;
+    color:var(--color-primary);
+    font-weight:700;
+    margin-bottom:1rem;
+}
+
+.roadmap-title{
+    font-size:1.3rem;
+    font-weight:700;
+    color:var(--color-dark);
+    margin-bottom:.75rem;
+}
+
+.roadmap-topics{
+    display:flex;
+    flex-wrap:wrap;
+    gap:.6rem;
+    margin-top:1rem;
+}
+
+.roadmap-topics span{
+    padding:.45rem .8rem;
+    background:#f8fafc;
+    border-radius:999px;
+    font-size:.85rem;
+    border:1px solid rgba(15,23,42,.08);
+}
+
+@media(max-width:768px){
+    .roadmap::before{left:18px;}
+    .roadmap-item{padding-left:55px;}
+    .roadmap-dot{
+        left:6px;
+        width:24px;
+        height:24px;
+        border-width:3px;
+    }
+}

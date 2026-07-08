@@ -1,0 +1,79 @@
+@import url("variables.css");
+
+/* Animations */
+
+.fade-up{
+    opacity:0;
+    transform:translateY(40px);
+    transition:opacity .8s ease,transform .8s ease;
+}
+
+.fade-up.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.fade-left{
+    opacity:0;
+    transform:translateX(-40px);
+    transition:opacity .8s ease,transform .8s ease;
+}
+
+.fade-left.show{
+    opacity:1;
+    transform:translateX(0);
+}
+
+.fade-right{
+    opacity:0;
+    transform:translateX(40px);
+    transition:opacity .8s ease,transform .8s ease;
+}
+
+.fade-right.show{
+    opacity:1;
+    transform:translateX(0);
+}
+
+.zoom-in{
+    opacity:0;
+    transform:scale(.9);
+    transition:opacity .7s ease,transform .7s ease;
+}
+
+.zoom-in.show{
+    opacity:1;
+    transform:scale(1);
+}
+
+.float{
+    animation:float 6s ease-in-out infinite;
+}
+
+.glow:hover{
+    box-shadow:0 0 30px rgba(37,99,235,.35);
+}
+
+.hover-lift{
+    transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.hover-lift:hover{
+    transform:translateY(-8px);
+    box-shadow:var(--shadow-lg);
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.03);}
+    100%{transform:scale(1);}
+}
+
+.pulse{
+    animation:pulse 2.5s infinite;
+}

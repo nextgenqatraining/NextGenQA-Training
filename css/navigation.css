@@ -1,0 +1,120 @@
+@import url("variables.css");
+
+/* Navigation */
+
+.navbar-custom{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:var(--navbar-height);
+    z-index:1000;
+    background:rgba(15,23,42,.82);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+    transition:var(--transition);
+}
+
+.navbar-custom.scrolled{
+    background:rgba(15,23,42,.95);
+    box-shadow:var(--shadow-md);
+}
+
+.nav-wrapper{
+    width:min(92%,var(--container));
+    height:100%;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:.75rem;
+    font-size:1.35rem;
+    font-weight:var(--fw-extrabold);
+    color:#fff;
+}
+
+.logo-mark{
+    width:42px;
+    height:42px;
+    border-radius:12px;
+    display:grid;
+    place-items:center;
+    background:linear-gradient(135deg,var(--color-primary),var(--color-secondary));
+    color:#fff;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:2rem;
+}
+
+.nav-links a{
+    color:#e2e8f0;
+    font-weight:500;
+    position:relative;
+}
+
+.nav-links a:hover{
+    color:#fff;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0;
+    height:2px;
+    background:var(--color-primary);
+    transition:var(--transition);
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+
+.btn-demo{
+    padding:.85rem 1.6rem;
+    border-radius:999px;
+    background:linear-gradient(135deg,var(--color-primary),var(--color-secondary));
+    color:#fff;
+    font-weight:600;
+    box-shadow:var(--shadow-sm);
+}
+
+.btn-demo:hover{
+    transform:translateY(-2px);
+    box-shadow:var(--shadow-md);
+}
+
+.menu-toggle{
+    display:none;
+    color:#fff;
+    font-size:1.7rem;
+    cursor:pointer;
+}
+
+@media(max-width:992px){
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .nav-links,
+    .nav-actions{
+        display:none;
+    }
+}

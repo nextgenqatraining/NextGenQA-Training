@@ -1,0 +1,124 @@
+@import url("variables.css");
+
+/* Footer */
+
+.footer{
+    position:relative;
+    background:
+        radial-gradient(circle at top right, rgba(37,99,235,.18), transparent 35%),
+        linear-gradient(135deg,#0f172a,#111827);
+    color:#e2e8f0;
+    padding:5rem 0 2rem;
+    overflow:hidden;
+}
+
+.footer::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image:
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+    background-size:40px 40px;
+    pointer-events:none;
+}
+
+.footer-container{
+    width:min(92%, var(--container));
+    margin:auto;
+    position:relative;
+    z-index:2;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:2.5rem;
+    margin-bottom:3rem;
+}
+
+.footer-brand h3{
+    color:#fff;
+    margin-bottom:1rem;
+}
+
+.footer-brand p{
+    color:#94a3b8;
+    max-width:420px;
+}
+
+.footer-title{
+    color:#fff;
+    font-size:1.05rem;
+    margin-bottom:1rem;
+    font-weight:700;
+}
+
+.footer-links{
+    display:flex;
+    flex-direction:column;
+    gap:.75rem;
+}
+
+.footer-links a{
+    color:#94a3b8;
+    transition:var(--transition);
+}
+
+.footer-links a:hover{
+    color:#fff;
+    padding-left:.25rem;
+}
+
+.social-icons{
+    display:flex;
+    gap:1rem;
+    margin-top:1rem;
+}
+
+.social-icons a{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    background:rgba(255,255,255,.08);
+    color:#fff;
+    transition:var(--transition);
+}
+
+.social-icons a:hover{
+    background:linear-gradient(135deg,var(--color-primary),var(--color-secondary));
+    transform:translateY(-3px);
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.08);
+    padding-top:1.5rem;
+    text-align:center;
+    color:#94a3b8;
+    font-size:.95rem;
+}
+
+@media(max-width:992px){
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:768px){
+
+    .footer-grid{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .social-icons{
+        justify-content:center;
+    }
+
+    .footer-brand p{
+        margin:auto;
+    }
+}
